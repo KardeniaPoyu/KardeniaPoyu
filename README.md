@@ -33,7 +33,7 @@
   <a href="https://blog.apoyu.com" target="_blank">
     <img src="https://img.shields.io/badge/Blog-F5C2E7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Blog" />
   </a>
-  <a href="mailto:kardeniapoyu@zohomail.jp" target="_blank">
+  <a href="mailto:hello@apoyu.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-CDD6F4?style=for-the-badge&logo=maildotru&logoColor=1E1E2E" alt="Email" />
   </a>
 </p>
